@@ -64,6 +64,18 @@ RULES: list[tuple[str, str, str, re.Pattern[str], set[str]]] = [
         re.compile(r"\brequests\.(?:get|post|put)\((?![^)]*timeout\s*=)[^)]+\)"),
         {".py"},
     ),
+    (
+        "ABA-008",
+        "MEDIUM",
+        "Unvalidated URL fetch sink (potential SSRF / unrestricted egress surface)",
+        re.compile(
+            r"(?:requests\.(?:get|post)\(\s*(?:url|target_url|endpoint|uri|args\[|params\[)"
+            r"|urllib\.request\.urlopen\(\s*(?:url|target_url|endpoint|uri)"
+            r"|fetch\(\s*(?:url|targetUrl|endpoint|uri|args\.|params\.))",
+            re.I,
+        ),
+        {".py", ".ts", ".js"},
+    ),
 ]
 
 
@@ -252,7 +264,7 @@ def run_mcp_stdio() -> int:
                 "result": {
                     "protocolVersion": "2024-11-05",
                     "capabilities": {"tools": {}},
-                    "serverInfo": {"name": "agent-boundary-audit", "version": "0.1.0"},
+                    "serverInfo": {"name": "agent-boundary-audit", "version": "1.0.0"},
                 },
             }
         elif method == "tools/list":

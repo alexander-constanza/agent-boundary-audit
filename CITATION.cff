@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use agent-boundary-audit or the 2026 MCP ecosystem audit dataset in research or engineering guidance, please cite it using this metadata."
+title: "agent-boundary-audit: Zero-Dependency MCP & Agent Security Scanner and Eval Noise-Floor Calibrator"
+version: 1.0.0
+date-released: 2026-12-23
+license: MIT
+authors:
+  - family-names: Constanza
+    given-names: Alexander
+    affiliation: "Independent Forward-Deployed Engineer & Anthropic Vetted Security Researcher (CVP)"
+repository-code: "https://github.com/alexander-constanza/agent-boundary-audit"
+url: "https://alexander-constanza.vercel.app/research/empirical-security-audit-public-mcp-servers"
+keywords:
+  - model-context-protocol
+  - mcp-security
+  - ai-security
+  - llm-evaluation
+  - static-analysis
+  - zero-dependency

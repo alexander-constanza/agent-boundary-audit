@@ -1,0 +1,19 @@
+{
+  "title": "agent-boundary-audit v1.0.0: Zero-Dependency MCP Security Scanner and 2026 Empirical Ecosystem Audit",
+  "description": "Zero-dependency Python standard-library static security scanner and Model Context Protocol (MCP) stdio server auditing ABA-001 through ABA-008 boundary rules, plus empirical LLM evaluation noise-floor calibration and anonymized 2026 public MCP server audit statistics.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Constanza, Alexander",
+      "affiliation": "Independent Forward-Deployed Engineer & Anthropic Vetted Security Researcher (CVP)"
+    }
+  ],
+  "keywords": [
+    "Model Context Protocol",
+    "MCP Security",
+    "Agentic AI Security",
+    "LLM Evaluation Variance",
+    "Static Analysis"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-23T11:21:51Z",
+  "scanner": "agent-boundary-audit v1.0.0 (read-only static analysis)",
+  "privacy_note": "Strictly anonymized aggregate statistics. Zero individual unpatched repository names are published.",
+  "repos_audited": 111,
+  "files_scanned": 525,
+  "language_breakdown": {
+    "TypeScript": 51,
+    "Python": 47,
+    "Go": 5,
+    "JavaScript": 4,
+    "C#": 2,
+    "Swift": 1,
+    "Kotlin": 1
+  },
+  "star_quartiles": {
+    "p25": 805,
+    "median": 1259,
+    "p75": 2653,
+    "max": 93115
+  },
+  "repos_with_any_finding": 61,
+  "pct_with_any_finding": 55.0,
+  "repos_with_high_or_critical": 50,
+  "pct_with_high_or_critical": 45.0,
+  "rules": [
+    {
+      "rule_id": "ABA-001",
+      "severity": "CRITICAL",
+      "title": "Hardcoded API key or bearer credential",
+      "repos_affected": 0,
+      "pct_of_repos": 0.0
+    },
+    {
+      "rule_id": "ABA-002",
+      "severity": "HIGH",
+      "title": "Prompt-poisoning / hidden tool-description override",
+      "repos_affected": 1,
+      "pct_of_repos": 0.9
+    },
+    {
+      "rule_id": "ABA-003",
+      "severity": "HIGH",
+      "title": "Sensitive host path / docker.sock mount without :ro",
+      "repos_affected": 0,
+      "pct_of_repos": 0.0
+    },
+    {
+      "rule_id": "ABA-004",
+      "severity": "HIGH",
+      "title": "Container missing non-root USER or no-new-privileges",
+      "repos_affected": 46,
+      "pct_of_repos": 41.4
+    },
+    {
+      "rule_id": "ABA-005",
+      "severity": "HIGH",
+      "title": "Dynamic shell=True / child_process.exec surface",
+      "repos_affected": 3,
+      "pct_of_repos": 2.7
+    },
+    {
+      "rule_id": "ABA-006",
+      "severity": "MEDIUM",
+      "title": "Ambient full environment pass-through",
+      "repos_affected": 5,
+      "pct_of_repos": 4.5
+    },
+    {
+      "rule_id": "ABA-007",
+      "severity": "MEDIUM",
+      "title": "Outbound HTTP/API call missing explicit timeout",
+      "repos_affected": 6,
+      "pct_of_repos": 5.4
+    },
+    {
+      "rule_id": "ABA-008",
+      "severity": "MEDIUM",
+      "title": "Unvalidated URL fetch sink (SSRF surface)",
+      "repos_affected": 6,
+      "pct_of_repos": 5.4
+    }
+  ]
+}

@@ -44,6 +44,17 @@ python3 -m agent_boundary_audit.cli mcp-stdio
 
 ---
 
+## 2026 Empirical Public MCP Ecosystem Audit (`N = 111` Repos)
+
+Read-only static analysis of **525 high-signal source and container files** across **111 distinct public GitHub MCP server repositories** (median `1,259` stars, max `93,115` stars; strictly anonymized — zero individual unpatched repos named):
+
+- **`61/111` (`55.0%`)** triggered ≥1 boundary finding (`ABA-001`–`ABA-008`).
+- **`50/111` (`45.0%`)** triggered ≥1 **HIGH/CRITICAL** finding — led by **`ABA-004` (`41.4%`)** containers missing non-root `USER` / `no-new-privileges`, **`ABA-007` (`5.4%`)** missing HTTP timeouts, **`ABA-008` (`5.4%`)** unvalidated URL fetch/SSRF sinks, **`ABA-006` (`4.5%`)** ambient env pass-through, **`ABA-005` (`2.7%`)** `shell=True`/`child_process.exec`, and **`ABA-002` (`0.9%`)** prompt-override directive.
+
+Full anonymized JSON dataset and report: [`benchmarks/REPORT.md`](benchmarks/REPORT.md) · [`benchmarks/mcp_ecosystem_audit_2026.json`](benchmarks/mcp_ecosystem_audit_2026.json).
+
+---
+
 ## Production Architecture & Hardening Advisory
 
 Need an embedded **2-Week AI Security, Guardrail & Evaluation Architecture Sprint** or **Forward-Deployed Engineering Mandate**?

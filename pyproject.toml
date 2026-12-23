@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agent-boundary-audit"
-version = "0.1.0"
+version = "1.0.0"
 description = "Zero-dependency static security scanner for Model Context Protocol (MCP) servers, agent tool boundaries, Docker sandboxes, and empirical LLM evaluation noise-floor calibration."
 readme = "README.md"
 license = {text = "MIT"}
