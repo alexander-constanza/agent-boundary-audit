@@ -58,4 +58,4 @@ Full anonymized JSON dataset and report: [`benchmarks/REPORT.md`](benchmarks/REP
 ## Production Architecture & Hardening Advisory
 
 Need an embedded **2-Week AI Security, Guardrail & Evaluation Architecture Sprint** or **Forward-Deployed Engineering Mandate**?
-- **Interactive Portfolio, 128 Verified Case Studies & 30-Second Readiness Diagnostic:** https://alexander-constanza.vercel.app
+- **Interactive Portfolio, 128 Verified Case Studies & 30-Second Readiness Diagnostic:** https://alexanderconstanza.com
