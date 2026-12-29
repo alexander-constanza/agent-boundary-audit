@@ -1,0 +1,27 @@
+{
+  "name": "agent-boundary-audit",
+  "version": "1.0.1",
+  "description": "Zero-dependency static security scanner for MCP servers, agent tool boundaries, Docker sandboxes, and LLM evaluation noise-floor calibration.",
+  "license": "MIT",
+  "homepage": "https://alexanderconstanza.com/cli",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexander-constanza/agent-boundary-audit.git"
+  },
+  "bin": {
+    "agent-boundary-audit": "bin/agent-boundary-audit.js"
+  },
+  "files": [
+    "bin/",
+    "agent_boundary_audit/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "ai-security",
+    "llm-evals",
+    "prompt-injection",
+    "static-analysis"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "agent-boundary-audit",
+  "version": "1.0.1",
+  "description": "Zero-dependency static security scanner for MCP servers, agent tool boundaries, Docker sandboxes, and LLM eval variance calibration.",
+  "mcpServers": {
+    "agent-boundary-audit": {
+      "command": "agent-boundary-audit",
+      "args": ["mcp-stdio"]
+    }
+  }
+}

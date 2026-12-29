@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agent-boundary-audit"
-version = "1.0.0"
+version = "1.0.1"
 description = "Zero-dependency static security scanner for Model Context Protocol (MCP) servers, agent tool boundaries, Docker sandboxes, and empirical LLM evaluation noise-floor calibration."
 readme = "README.md"
 license = {text = "MIT"}
@@ -23,8 +23,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://alexander-constanza.vercel.app"
-Documentation = "https://alexander-constanza.vercel.app/research"
+Homepage = "https://alexanderconstanza.com/cli"
+Documentation = "https://alexanderconstanza.com/docs"
 Repository = "https://github.com/alexander-constanza/agent-boundary-audit"
 Issues = "https://github.com/alexander-constanza/agent-boundary-audit/issues"
 

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.alexander-constanza/agent-boundary-audit",
+  "description": "Zero-dependency static security scanner for MCP servers, agent tool boundaries, Docker sandboxes, and LLM evaluation noise-floor calibration.",
+  "repository": {
+    "url": "https://github.com/alexander-constanza/agent-boundary-audit",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "agent-boundary-audit",
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeArguments": [],
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp-stdio"
+        }
+      ]
+    }
+  ]
+}
