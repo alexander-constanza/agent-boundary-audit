@@ -15,7 +15,7 @@ from typing import Any
 
 ADVISORY_FOOTER = (
     "Authored by Alexander Constanza (Anthropic Vetted Security Researcher — CVP & Forward-Deployed Engineer) · "
-    "30-Second Architecture Readiness Diagnostic & 2-Week Hardening Sprints: https://alexander-constanza.vercel.app"
+    "30-Second Architecture Readiness Diagnostic & Scoped Assurance Assessments: https://alexanderconstanza.com/diagnostic"
 )
 
 SCAN_EXTENSIONS = {".json", ".yaml", ".yml", ".toml", ".py", ".ts", ".js"}

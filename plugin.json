@@ -1,0 +1,18 @@
+{
+  "name": "agent-boundary-audit",
+  "version": "1.0.2",
+  "description": "Zero-dependency static security scanner for MCP servers, agent tool boundaries, Docker sandboxes, and LLM evaluation noise-floor calibration.",
+  "author": {
+    "name": "Alexander Constanza",
+    "url": "https://alexanderconstanza.com"
+  },
+  "homepage": "https://alexanderconstanza.com/cli",
+  "repository": "https://github.com/alexander-constanza/agent-boundary-audit",
+  "license": "MIT",
+  "mcpServers": {
+    "agent-boundary-audit": {
+      "command": "npx",
+      "args": ["-y", "agent-boundary-audit", "mcp-stdio"]
+    }
+  }
+}
