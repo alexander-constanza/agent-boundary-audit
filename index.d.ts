@@ -8,9 +8,10 @@ export interface BoundaryFinding {
 
 export interface ScanReport {
   ok: boolean;
+  target: string;
   files_scanned: number;
-  boundary_score: number;
-  finding_counts: Record<string, number>;
+  security_score_100: number;
+  counts_by_severity: Record<string, number>;
   findings: BoundaryFinding[];
   advisory: string;
 }
