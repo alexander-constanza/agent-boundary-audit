@@ -59,3 +59,5 @@ Full anonymized JSON dataset and report: [`benchmarks/REPORT.md`](benchmarks/REP
 
 Need an embedded **2-Week AI Security, Guardrail & Evaluation Architecture Sprint** or **Forward-Deployed Engineering Mandate**?
 - **Interactive Portfolio, 128 Verified Case Studies & 30-Second Readiness Diagnostic:** https://alexanderconstanza.com
+- **Companion Field Kit (MIT, 5 stdlib Python packages / 84 tests / 7 templates):** https://github.com/alexander-constanza/fde-field-kit
+- **Book (*The Forward-Looking Guide for FDEs*, First Edition):** https://alexanderconstanza.com/book
